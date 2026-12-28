@@ -104,5 +104,19 @@
     "name": "Python",
     "description": "Used for data analytics (with Pandas)",
     "inProgress": false
+  },
+  {
+    "type": "skill",
+    "icon": "r",
+    "name": "R",
+    "description": "Data analytics only",
+    "inProgress": false
+  },
+  {
+    "type": "skill",
+    "icon": "java",
+    "name": "Java",
+    "description": "",
+    "inProgress": false
   }
 ]
