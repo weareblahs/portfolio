@@ -16,10 +16,12 @@ export const Heading = () => {
           </h1>
 
           {/* update info */}
-          <h1>
+          <h2 className="text-2xl mt-2">
             <b>See this?</b> Website update in progress. Most stuff here is
-            readable and accessible.
-          </h1>
+            readable and accessible. <b>Desktop recommended</b>
+            <i> (for now)</i>
+            <b>.</b>
+          </h2>
         </div>
         {/* introduction end */}
 
