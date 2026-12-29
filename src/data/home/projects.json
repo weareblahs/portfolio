@@ -6,12 +6,13 @@
     "image": "Project image URL",
     "ghLink": "GitHub source link",
     "web": true,
-    "webURL": "Project web URL (if web is set to true)"
+    "webURL": "Project web URL (if web is set to true)",
+    "subpages": [{ "title": "Title for selector", "link": "URL" }]
   },
   {
     "type": "project",
     "name": "bus?",
-    "description": "Experimental bus tracking app for rapidPenang, rapidKL and rapidPahang via Malaysia's Open Government API.",
+    "description": "Experimental bus tracking app for rapidPenang, rapidKL and BAS.my buses via Malaysia's Open Government API.",
     "image": "/screenshots/bqm.png",
     "ghLink": "https://github.com/weareblahs/bus",
     "web": true,
